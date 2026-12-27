@@ -1,18 +1,26 @@
 # polynomial-horner
 
-Evaluate polynomial coefficients with Horner form and report operation count.
+Evaluate a polynomial efficiently with Horner’s method.
 
-Category: Mathematics. 
+## Python API
 
-## Run
+```python
+from polynomial_horner import solve
+value = solve(coefficients, x)
+```
 
-`python -m unittest discover -s tests -v`
+Provide coefficients in descending power order. For example, `[2, 0, 1]` represents `2x² + 1`.
 
-From the repository root in PowerShell, run:
+```python
+from polynomial_horner import solve
+print(solve([2, 0, 1], 3))  # 19
+```
+
+The function returns the polynomial value and rejects an empty coefficient sequence.
+
+## Tests
 
 ```powershell
 $env:PYTHONPATH = "src"
 py -m unittest discover -s tests -v
 ```
-
-Import the project-specific `solve` function from the package named in its source folder. The test file contains the verified reference input and expected result.
