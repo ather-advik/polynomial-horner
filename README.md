@@ -2,7 +2,7 @@
 
 Evaluate polynomial coefficients with Horner form and report operation count.
 
-Category: Mathematics. Experimental educational software; AI assistance was used.
+Category: Mathematics. 
 
 ## Run
 
